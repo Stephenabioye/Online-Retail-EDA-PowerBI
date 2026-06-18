@@ -80,8 +80,7 @@ Gift and homeware items consistently lead sales. The **REGENCY CAKESTAND 3 TIER*
 ## Project Files
 | File | Description |
 |---|---|
-| `OnlineRetail.xlsx` | Raw dataset |
-| `OnlineRetail_Dashboard.pbix` | Power BI dashboard file |
+| `E-commerce Retail Data.pbix` | Power BI dashboard file |
 
 ## About
 This project was completed as part of a **Data Analytics Internship at AnalystLab Africa (2026)**, demonstrating skills in large-scale data cleaning, Power Query transformation, exploratory data analysis, and business intelligence dashboard design.
